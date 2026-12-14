@@ -143,7 +143,7 @@ function WeddingCard({ service }: { service: Offering }) {
           className="display whitespace-nowrap text-[15px] lg:text-[19px]"
           style={{ letterSpacing: '-.01em' }}
         >
-          Starting at <span className="italic">$1,500</span>
+          Starting at <span className="italic">{service.price}</span>
         </p>
       </div>
 

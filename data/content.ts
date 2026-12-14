@@ -22,6 +22,7 @@ export const HOME_LEDE_MOBILE =
 
 export type Offering = {
   name: string;
+  /** Starting price, shown as "Starting at {price}". */
   price: string;
   blurb: string;
   includes: string[];
@@ -30,7 +31,7 @@ export type Offering = {
 export const WEDDING_SERVICES: Offering[] = [
   {
     name: 'Wedding Photography',
-    price: 'Starting at $1,500',
+    price: '$1,000',
     blurb:
       'Your wedding day is made up of moments that deserve to be remembered. My goal is to capture those moments naturally — from the big milestones to the little details — so you can look back and relive your day for years to come.',
     includes: [
@@ -48,7 +49,7 @@ export const WEDDING_SERVICES: Offering[] = [
   },
   {
     name: 'Wedding Videography',
-    price: 'Starting at $1,500',
+    price: '$1,000',
     blurb:
       'Your wedding day is filled with moments you’ll never want to forget. My goal is to capture those moments as they naturally unfold, creating a wedding film that lets you relive the emotions, laughter, and memories for years to come.',
     includes: [
